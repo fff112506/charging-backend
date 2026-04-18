@@ -1,0 +1,11 @@
+{
+  "residential": 8,
+  "commercial": 6,
+  "office": 7,
+  "transport": 9,
+  "education": 5,
+  "healthcare": 5,
+  "fuel": 10,
+  "parking": 10,
+  "other": 3
+}
